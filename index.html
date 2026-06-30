@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HVAL Cars</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+<div class="loader-dots">
+<span></span>
+<span></span>
+<span></span>
+</div>
+</div>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+
+    
+
+    <div class="logo-text">
+        <h2>HVAL</h2>
+        <span>Luxury Cars</span>
+    </div>
+
+</div>
+
+
+<nav>
+
+<a href="#home" data-key="navHome">الرئيسية</a>
+<a href="#cars" data-key="navCars">السيارات</a>
+<a href="#services" data-key="navServices">الخدمات</a>
+<a href="#gallery" data-key="navGallery">المعرض</a>
+<a href="#contact" data-key="navContact">اتصل بنا</a>
+
+</nav>
+
+<div class="header-buttons">
+
+<select id="languageSwitcher">
+
+<option value="ar">العربية</option>
+<option value="ku">کوردی</option>
+<option value="en">English</option>
+
+</select>
+
+<button id="themeToggle">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+</div>
+
+</header>
+
+<!-- Hero -->
+
+<section id="home" class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+
+<h1 data-key="heroTitle">
+معرض HVAL للسيارات
+</h1>
+
+<p data-key="heroText">
+أفضل السيارات للبيع والتأجير في أربيل
+</p>
+
+<a href="#contact" class="hero-btn" data-key="contactBtn">
+اتصل بنا
+</a>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section class="about fade">
+
+<h2 data-key="aboutTitle">عن المعرض</h2>
+
+<p data-key="aboutText">
+يقع معرض HVAL في أربيل شارع كوية مقابل Mega Mall ويقدم أفضل السيارات للبيع والتأجير مع خدمات نقل الملكية وإنجاز الأوراق.
+</p>
+
+</section>
+
+<!-- Cars -->
+
+<section id="cars" class="cars fade">
+
+<h2 data-key="carsTitle">السيارات المتوفرة</h2>
+
+<div class="cars-grid">
+
+<!-- BMW -->
+
+<div class="car-card">
+
+<img src="car1.jpg" alt="">
+
+<h3>BMW</h3>
+
+<p data-key="price">السعر</p>
+<span>$12,000</span>
+
+<ul>
+<li>2021</li>
+<li>120,000 KM</li>
+<li>Automatic</li>
+</ul>
+
+</div>
+
+<!-- Toyota -->
+
+<div class="car-card">
+
+<img src="car2.jpg" alt="">
+
+<h3>Toyota</h3>
+
+<p data-key="price">السعر</p>
+<span>$9,000</span>
+
+<ul>
+<li>2020</li>
+<li>150,000 KM</li>
+<li>Automatic</li>
+</ul>
+
+</div>
+
+<!-- Land Cruiser -->
+
+<div class="car-card">
+
+<img src="car3.jpg" alt="">
+
+<h3>Land Cruiser</h3>
+
+<p data-key="price">السعر</p>
+<span>$20,000</span>
+
+<ul>
+<li>2022</li>
+<li>80,000 KM</li>
+<li>Automatic</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Services -->
+
+<section id="services" class="services fade">
+
+<h2 data-key="servicesTitle">
+الخدمات
+</h2>
+
+<div class="services-grid">
+
+<div class="service-box">
+<i class="fa-solid fa-car"></i>
+<h3 data-key="service1">بيع سيارات</h3>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-key"></i>
+<h3 data-key="service2">تأجير سيارات</h3>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-file-signature"></i>
+<h3 data-key="service3">تحويل السيارة باسم الزبون</h3>
+</div>
+
+<div class="service-box">
+<i class="fa-solid fa-file-circle-check"></i>
+<h3 data-key="service4">التكفل بمصاريف الأوراق</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section id="gallery" class="gallery fade">
+
+<h2 data-key="galleryTitle">
+معرض الصور
+</h2>
+
+<div class="gallery-grid">
+
+<img src="gallery1.jpg">
+<img src="gallery2.jpg">
+<img src="gallery3.jpg">
+<img src="gallery4.jpg">
+
+</div>
+
+</section>
+
+<!-- Location -->
+
+<section class="location fade">
+
+<h2 data-key="locationTitle">
+الموقع والخرائط
+</h2>
+
+<div class="location-info">
+
+<p data-key="airport">
+يبعد عن مطار أربيل 10 كم
+</p>
+
+<p data-key="citadel">
+يبعد عن قلعة أربيل 3 كم
+</p>
+
+<p data-key="mall">
+يبعد عن Family Mall 7 كم
+</p>
+
+</div>
+
+<div class="map">
+    <iframe
+src="https://maps.google.com/maps?q=36.196977,44.064146&t=&z=15&ie=UTF8&iwloc=&output=embed"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<!-- Reviews -->
+
+<section class="reviews fade">
+
+<h2 data-key="reviewsTitle">
+آراء العملاء
+</h2>
+
+<div class="reviews-grid">
+
+<div class="review">
+
+<img src="client1.jpg">
+
+<h3>Ahmed</h3>
+
+<p data-key="review1">
+خدمة ممتازة وأسعار مناسبة جداً.
+</p>
+
+</div>
+
+<div class="review">
+
+<img src="client2.jpg">
+
+<h3>Omar</h3>
+
+<p data-key="review2">
+أفضل معرض تعاملت معه في أربيل.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="contact fade">
+
+<h2 data-key="contactTitle">
+اتصل بنا
+</h2>
+
+<div class="contact-box">
+
+<a href="https://wa.me/9647830929916">
+<i class="fab fa-whatsapp"></i>
+WhatsApp
+</a>
+
+<a href="tel:07830929916">
+<i class="fa-solid fa-phone"></i>
+07830929916
+</a>
+
+<a href="mailto:3p4ad@gmail.com">
+<i class="fa-solid fa-envelope"></i>
+3p4ad@gmail.com
+</a>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<div class="footer-logo">
+<img src="logo.png">
+</div>
+
+<div class="footer-links">
+
+<h3 data-key="quickLinks">
+روابط سريعة
+</h3>
+
+<a href="#home">Home</a>
+<a href="#cars">Cars</a>
+<a href="#services">Services</a>
+
+</div>
+
+<div class="footer-policy">
+
+<h3 data-key="policyTitle">
+السياسات
+</h3>
+
+<p data-key="policy1">
+السيارة المباعة لا ترد ولا تسترجع.
+</p>
+
+<p data-key="policy2">
+تحويل السيارة باسم الزبون مباشرة بعد الشراء.
+</p>
+
+</div>
+
+<div class="footer-social">
+
+<a href="https://www.instagram.com/3p4ad?igsh=MXV5aXk0ZjA5ZDhoYg=="><i class="fab fa-instagram"></i></a>
+<a href="viber://chat?number=07830929916"><i class="fab fa-viber"></i></a>
+<a href="t.me/B_9_N_1"><i class="fab fa-telegram"></i></a>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
